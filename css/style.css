@@ -16,10 +16,31 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  padding: 16px 20px;
+  border-bottom: 1px solid #d4d9e1;
 }
 .logo {
   font-family: var(--font-body);
   font-size: 15px;
+  text-decoration: none;
+  color: inherit;
+}
+
+#hamburger-menu {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: 1px solid #ccc;
+  padding: 8px;
+  cursor: pointer;
+}
+.site-header nav {
+  flex-basis: 100%;
+  margin-top: 16px;
+  display: none;
 }
 
 .navbar-links {
@@ -29,8 +50,17 @@ body {
   list-style: none;
   margin: 0;
   font-size: 12px;
-  padding-right: 10px;
+  padding: 5px;
   gap: 20px;
+}
+#mobile-menu.is-open .navbar-links {
+  display: flex;
+  flex-direction: column;
+}
+#mobile-menu.is-open {
+  display: block;
+  border-top: 1px solid #d4d9e1;
+  padding-top: 10px;
 }
 
 .navbar-links a {
@@ -40,6 +70,19 @@ body {
 }
 
 @media (min-width: 768px) {
+  #hamburger-menu {
+    display: none;
+  }
+  .site-header nav {
+    display: block;
+    flex-basis: auto;
+    margin-top: 0;
+  }
+  #mobile-menu.is-open .navbar-links {
+    flex-direction: row;
+    display: block;
+    border-top: none;
+  }
   .navbar-links {
     display: flex;
     justify-content: flex-end;

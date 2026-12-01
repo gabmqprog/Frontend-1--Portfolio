@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script src="js/main.js" defer></script>
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css?family=Audiowide"
@@ -18,8 +19,31 @@
   <body>
     <header class="site-header">
       <a href="index.html" class="logo">Gabriela Mora</a>
+      <button
+        type="button"
+        id="hamburger-menu"
+        aria-label="Öppna menyn"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg
+          class="icon-hamburger"
+          aria-hidden="true"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+        >
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
 
-      <nav>
+      <nav id="mobile-menu">
         <ul class="navbar-links">
           <li><a href="#about-me">Om mig</a></li>
           <li><a href="#skills">Min verktygslåda</a></li>
