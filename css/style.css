@@ -1,0 +1,23 @@
+:root {
+  --color-primary: #293b58;
+  --color-background: #f5f2ed;
+  --color-accent: #d6e1ef;
+  --color-text: #293b58;
+  --color-button-primary: #405a80;
+  --color-button: #ccd9eb;
+  --font-body: "Manrope";
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-heading-alt: "Cormorant Garamond", serif;
+}
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  margin: 0;
+}
+
+.arrow {
+  display: inline-block;
+  margin-left: 6px;
+  font-size: 1.2em;
+}
