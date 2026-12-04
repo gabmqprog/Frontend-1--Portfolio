@@ -21,3 +21,20 @@ body {
   margin-left: 6px;
   font-size: 1.2em;
 }
+
+.section-label {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.5;
+}
+
+.section-title {
+  font-size: 30px;
+  font-family: var(--font-heading-alt);
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 37px;
+  }
+}
