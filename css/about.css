@@ -1,0 +1,42 @@
+.about-lable {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.about h2 {
+  font-size: 30px;
+  font-family: var(--font-heading-alt);
+}
+
+.about {
+  background-color: var(--color-primary);
+  padding: 2rem;
+  color: #f6f4ed;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+  .about {
+    display: grid;
+    grid-template-columns: 37fr 55fr;
+    column-gap: 1rem;
+    row-gap: 1rem;
+    align-content: start;
+    padding: 60px 8%;
+  }
+  .about-header {
+    grid-row: 1 / span 3;
+  }
+  .about > p {
+    grid-column: 2;
+  }
+
+  .about-description {
+    margin: 0;
+    max-width: 650px;
+  }
+  .about h2 {
+    font-size: 40px;
+  }
+}
