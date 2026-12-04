@@ -4,6 +4,7 @@
 
 .hero h1 {
   font-family: var(--font-heading);
+  line-height: 1.15;
 }
 .hero h1 span {
   display: block;
