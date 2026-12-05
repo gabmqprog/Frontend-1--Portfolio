@@ -1,3 +1,7 @@
+.projects-header {
+  margin-bottom: 35px;
+}
+
 .project-card {
   width: 100%;
   background-color: white;
@@ -9,6 +13,10 @@
   border: 1px solid var(--color-button-primary);
 }
 
+.project-card h3 {
+  font-weight: 900;
+}
+
 .project-image {
   width: 100%;
   height: auto;
@@ -17,7 +25,7 @@
 }
 
 .project-card p {
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.6;
 }
 
@@ -40,6 +48,10 @@
 @media (min-width: 768px) {
   .projects-header {
     grid-column: 1/-1;
+    margin-bottom: 0;
+  }
+  .projects-header h2 {
+    margin-bottom: 0;
   }
 
   .projects {
