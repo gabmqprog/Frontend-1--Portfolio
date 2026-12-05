@@ -37,6 +37,10 @@ body {
 .section-container {
   padding: 2rem;
 }
+.text-link {
+  text-decoration: none;
+  color: var(--color-text);
+}
 
 @media (min-width: 768px) {
   .section-title {

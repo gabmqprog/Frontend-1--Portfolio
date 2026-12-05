@@ -49,10 +49,7 @@
   margin-top: 20px;
   font-size: 13px;
 }
-.hero-social-links a {
-  text-decoration: none;
-  color: var(--color-text);
-}
+
 @media (min-width: 768px) {
   .hero {
     padding: 60px 8%;
