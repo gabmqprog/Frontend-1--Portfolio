@@ -1,8 +1,15 @@
 .projects-header {
-  margin-bottom: 35px;
+  margin-bottom: 0px;
+}
+.projects {
+  display: grid;
+  gap: 20px;
+  padding-top: 16px;
 }
 
 .project-card {
+  display: flex;
+  flex-direction: column;
   width: 100%;
   background-color: white;
   font-size: 14px;
@@ -19,7 +26,8 @@
 
 .project-image {
   width: 100%;
-  height: auto;
+  aspect-ratio: 16/9;
+  object-fit: contain;
   border-radius: 8px;
   display: block;
 }
@@ -45,18 +53,21 @@
   border: 1px solid var(--color-button-primary);
 }
 
+.project-card .text-link {
+  margin-top: 16px;
+}
+
 @media (min-width: 768px) {
   .projects-header {
     grid-column: 1/-1;
     margin-bottom: 0;
   }
-  .projects-header h2 {
-    margin-bottom: 0;
-  }
 
   .projects {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1rem;
+  }
+  .project-card .text-link {
+    margin-top: auto;
   }
 }
