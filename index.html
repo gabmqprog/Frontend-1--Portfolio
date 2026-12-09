@@ -3,12 +3,14 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="stylesheet" type="text/css" href="css/style.css" />
     <link rel="stylesheet" href="css/header.css" />
     <link rel="stylesheet" href="css/hero.css" />
-    <link rel="stylesheet" href="css/skills.css" />
     <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/skills.css" />
     <link rel="stylesheet" href="css/projects.css" />
+    <link rel="Stylesheet" href="css/contact.css" />
     <script src="js/main.js" defer></script>
     <link
       rel="stylesheet"
@@ -161,6 +163,7 @@
             <li>HTML</li>
             <li>CSS</li>
             <li>JavaScript</li>
+            <li>Bootstrap</li>
             <li>WPF</li>
             <li>WinUI</li>
             <li>XAML</li>
@@ -268,6 +271,58 @@
             ></a
           >
         </article>
+      </section>
+      <section id="contact" class="contact section-container">
+        <header class="contact-intro">
+          <p class="section-label">● 04 /Kontakt</p>
+          <h2 class="contact-title">Bra saker börjar med ett hej.</h2>
+
+          <p>
+            Söker du en nyfiken LIA-student eller en bliviande .NET-utvecklare
+            med ett annat perspektiv? Jag berättar gärna mer.
+          </p>
+          <p class="contact-head">LIA · JUNIORA MÖJLIGHETER · SAMARBETEN</p>
+          <p class="contact-signoff">Jag ser fram emot att höra från dig!</p>
+        </header>
+
+        <form class="contact-form" onsubmit="return validateForm();" novalidate>
+          <p class="form-field">
+            <label for="nameInput">Namn: *</label>
+            <input
+              type="text"
+              id="nameInput"
+              placeholder="Ditt namn"
+              required
+            /><span id="nameError" class="form-error"></span>
+          </p>
+          <p class="form-field">
+            <label for="emailInput">E-post: *</label>
+            <input
+              type="email"
+              id="emailInput"
+              placeholder="namn@exempel.se"
+              required
+            /><span id="emailError" class="form-error"></span>
+          </p>
+
+          <p class="form-field">
+            <label for="messageInput">Meddelande: *</label>
+            <textarea
+              id="messageInput"
+              rows="5"
+              placeholder="Vad vill du prata om?"
+              required
+            ></textarea
+            ><span id="messageError" class="form-error"></span>
+          </p>
+
+          <p class="mandatory-text">
+            * Alla fält är obligatoriska. Använd en gilitg e-postadress.
+          </p>
+
+          <button type="submit" class="btn">Skicka meddelande</button>
+          <p id="formSuccess" class="form-success" role="status"></p>
+        </form>
       </section>
     </main>
   </body>
