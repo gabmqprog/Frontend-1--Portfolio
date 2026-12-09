@@ -285,7 +285,7 @@
           <p class="contact-signoff">Jag ser fram emot att höra från dig!</p>
         </header>
 
-        <form class="contact-form">
+        <form class="contact-form" onsubmit="return validateForm();" novalidate>
           <p class="form-field">
             <label for="nameInput">Namn: *</label>
             <input
@@ -293,7 +293,7 @@
               id="nameInput"
               placeholder="Ditt namn"
               required
-            />
+            /><span id="nameError" class="form-error"></span>
           </p>
           <p class="form-field">
             <label for="emailInput">E-post: *</label>
@@ -302,7 +302,7 @@
               id="emailInput"
               placeholder="namn@exempel.se"
               required
-            />
+            /><span id="emailError" class="form-error"></span>
           </p>
 
           <p class="form-field">
@@ -312,7 +312,8 @@
               rows="5"
               placeholder="Vad vill du prata om?"
               required
-            ></textarea>
+            ></textarea
+            ><span id="messageError" class="form-error"></span>
           </p>
 
           <p class="mandatory-text">
@@ -320,6 +321,7 @@
           </p>
 
           <button type="submit" class="btn">Skicka meddelande</button>
+          <p id="formSuccess" class="form-success" role="status"></p>
         </form>
       </section>
     </main>

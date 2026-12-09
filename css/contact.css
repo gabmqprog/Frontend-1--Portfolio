@@ -92,6 +92,14 @@
 .form-field {
   margin: 0;
 }
+.form-error {
+  color: rgb(228, 169, 169);
+  font-size: 12px;
+}
+.form-success {
+  color: #a8d5c2;
+  font-size: 13px;
+}
 
 @media (min-width: 700px) {
   .contact-title {
@@ -119,7 +127,8 @@
     }
     .contact-form .form-field:nth-child(3),
     .contact-form .mandatory-text,
-    .contact-form .btn {
+    .contact-form .btn,
+    .contact-form .form-success {
       grid-column: 1 / -1;
     }
     .mandatory-text {
