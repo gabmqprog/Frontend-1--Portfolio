@@ -12,7 +12,7 @@
 }
 
 .contact-signoff {
-  font-family: "Cormorant Garamond", serif;
+  font-family: var(--font-heading-alt);
   font-size: 17px;
   color: #f6f4ed;
   margin-top: 8px;
