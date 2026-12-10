@@ -1,0 +1,65 @@
+.weather-widget {
+  font-size: 10px;
+  background-color: var(--color-button);
+  font-family: var(--font-body);
+  padding: 10px;
+  border-radius: 3px;
+}
+
+.weather-intro h3 {
+  font-size: 25px;
+  font-family: var(--font-heading-alt);
+  margin: 0;
+  line-height: 1.1;
+}
+
+.weather-data p {
+  margin: 0;
+  font-weight: 500;
+}
+
+#temperature {
+  font-family: var(--font-heading-alt);
+  font-size: 40px;
+  white-space: nowrap;
+}
+.city {
+  font-weight: 600;
+  margin-top: 0;
+}
+
+.weather-result > p {
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+.weather-data {
+  margin-top: 0;
+}
+
+.temperature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.temperature img {
+  width: 48px;
+}
+
+@media (min-width: 768px) {
+  .weather-widget {
+    grid-column: 1/-1;
+    display: flex;
+    justify-content: space-between;
+    column-gap: 32px;
+    padding: 10px 35px;
+  }
+
+  .weather-intro h3 {
+    font-size: 30px;
+  }
+  .weather-result > p {
+    margin: 6px 0 0;
+  }
+}

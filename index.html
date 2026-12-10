@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="css/about.css" />
     <link rel="stylesheet" href="css/skills.css" />
     <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/weather.css" />
     <link rel="Stylesheet" href="css/contact.css" />
     <link rel="Stylesheet" href="css/contact-details.css" />
     <link rel="Stylesheet" href="css/footer.css" />
@@ -272,6 +273,23 @@
               >↗</span
             ></a
           >
+        </article>
+        <article class="weather-widget">
+          <header class="weather-intro">
+            <p>ETT LITET WEBBEXPERIMENT</p>
+            <h3>Lite väder. Mycket kod.</h3>
+            <p>Ett litet experiment med JavaScript och väder i realtid.</p>
+          </header>
+          <div class="weather-result">
+            <p class="city">Stockholm, Sverige:</p>
+            <div class="weather-data">
+              <p class="temperature">
+                <img id="weather-icon" src="assets/weather/cloudy.svg" alt="" />
+                <span id="temperature"> 8 °C </span>
+              </p>
+              <p id="weather">Molnigt</p>
+            </div>
+          </div>
         </article>
       </section>
       <section id="contact" class="contact section-container">
