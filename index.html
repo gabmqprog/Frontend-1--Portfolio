@@ -76,47 +76,59 @@
     </header>
     <main>
       <section class="hero">
-        <p class="section-label">● PORTFOLIO · NÄSTA STEG: LIA</p>
-        <h1>
-          <bold>Nyfiken i grunden. <span>Utvecklare på väg.</span></bold>
-        </h1>
-        <p class="hero-description">
-          Jag studerar till .NET-utvecklare på Nackademin. Med erfarenhet av
-          människor, ledarskap och problemlösning tar jag mig an nya utmaningar
-          inom teknik och utveckling.
-        </p>
-        <a href="#projects" class="hero-button">
-          Utforska mina projekt <span class="arrow" aria-hidden="true">↗</span>
-        </a>
+        <header class="hero-content">
+          <p class="section-label">● PORTFOLIO · NÄSTA STEG: LIA</p>
+          <h1>
+            <bold>Nyfiken i grunden. <span>Utvecklare på väg.</span></bold>
+          </h1>
+          <p class="hero-description">
+            Jag studerar till .NET-utvecklare på Nackademin. Med erfarenhet av
+            människor, ledarskap och problemlösning tar jag mig an nya
+            utmaningar inom teknik och utveckling.
+          </p>
+          <a href="#projects" class="hero-button">
+            Utforska mina projekt
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
 
-        <a href="#" class="hero-button-secondary">
-          Ladda ner CV <span class="arrow" aria-hidden="true">↓</span>
-        </a>
-        <nav class="hero-social-links">
           <a
-            class="text-link"
-            href="https://github.com/gabmqprog"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Besök min GitHub"
+            href="assets/docs/CV_Gabriela_Mora.pdf"
+            download
+            class="hero-button-secondary"
           >
-            GitHub <span class="arrow" aria-hidden="true">↗</span></a
-          >
-          <a
-            class="text-link"
-            href="https://www.linkedin.com/in/gabriela-mora-92839443a"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="Besök min LinkedIn"
-          >
-            LinkedIn <span class="arrow" aria-hidden="true">↗</span></a
-          >
-        </nav>
+            Ladda ner CV <span class="arrow" aria-hidden="true">↓</span>
+          </a>
+          <nav class="hero-social-links">
+            <a
+              class="text-link"
+              href="https://github.com/gabmqprog"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Besök min GitHub"
+            >
+              GitHub <span class="arrow" aria-hidden="true">↗</span></a
+            >
+            <a
+              class="text-link"
+              href="https://www.linkedin.com/in/gabriela-mora-92839443a"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Besök min LinkedIn"
+            >
+              LinkedIn <span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </nav>
+        </header>
+        <img
+          src="assets/GM-portraitpic.jpg"
+          class="self-portrait"
+          alt="Self-portrait"
+        />
       </section>
       <section id="about-me" class="about section-container">
         <header class="about-header">
           <p class="section-label">● 01 / Om mig</p>
-          <h2 class="section-title">Lite om mig</h2>
+          <h2 class="section-title about-title">Lite om mig</h2>
         </header>
         <p class="about-description">
           Jag har alltid trivts framför datorn och blev ofta den som fick rycka
@@ -127,17 +139,42 @@
 
         <p class="about-description">
           Min yrkesresa började med studier i juridik och mänskliga rättigheter,
-          men det var i arbetet med människor jag fastnade. Jag började som
-          vikarie inom LSS, fortsatte som boendestödjare och blev så småningom
-          gruppchef. Där fick jag kombinera problemlösning, service, samarbete
-          och ledarskap sådant jag verkligen trivs med.
+          men det var i arbetet med människor jag fann min plats. Jag började
+          som vikarie inom LSS, fortsatte som boendestödjare och blev så
+          småningom gruppchef. Där fick jag kombinera problemlösning, service,
+          samarbete och ledarskap - sådant jag verkligen trivs med.
         </p>
         <p class="about-description">
-          Nu har nyfikenheten lett mig vidare till systemutveckling. Det jag
-          gillar mest är utmaningen i att lösa problem och att ständigt få lära
-          mig något nytt. Jag ser fram emot att utvecklas tillsammans med andra
-          och vara med och skapa lösningar som gör skillnad.
+          Nu har nyfikenheten lett mig vidare till systemutveckling. Jag gillar
+          utmaningen i att lösa problem och att få lära mig något nytt. Jag
+          trivs med att samarbeta, vara delaktig i planeringen och utveckla
+          idéer tillsammans med andra.
         </p>
+        <p class="about-description">
+          När jag inte sitter framför datorn tycker jag om att njuta av god mat
+          i trevligt sällskap, resa och gå på konserter. Jag har också ett stort
+          intresse för inredning.
+        </p>
+        <figure class="about-gallery">
+          <img
+            src="assets/computerpic.jpg"
+            alt="Min arbetsplats med dator och anteckningsbok"
+            class="about-photo"
+          />
+          <!-- Grupperar de två mindre bilderna för Flexbox-layouten -->
+          <div class="gallery-side">
+            <img
+              src="assets/concert.jpg"
+              alt="Konsert i solnedgång"
+              class="about-photo"
+            />
+            <img
+              src="assets/Sunset-portugal.jpg"
+              alt="Solnedgång i Portugal"
+              class="about-photo sunset"
+            />
+          </div>
+        </figure>
       </section>
 
       <section id="skills" class="skills section-container">

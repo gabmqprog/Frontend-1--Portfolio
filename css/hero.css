@@ -15,6 +15,17 @@
   line-height: 1.6;
 }
 
+.self-portrait {
+  display: block;
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50% 50% 8px 8px;
+  margin: 24px auto 0;
+}
+
 .hero-button,
 .hero-button-secondary {
   display: inline-block;
@@ -53,10 +64,24 @@
 @media (min-width: 768px) {
   .hero {
     padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
   }
-  .hero-button,
-  .hero-button-secondary {
-    padding: 12px 14px;
-    font-size: 16px;
+  .self-portrait {
+    width: 230px;
+    margin: 0 0 0 30px;
+    flex-shrink: 0;
+  }
+}
+
+@media (min-width: 900px) {
+  .hero {
+    gap: 40px;
+  }
+
+  .self-portrait {
+    width: 260px;
+    margin: -10px 0 0 35px;
   }
 }
