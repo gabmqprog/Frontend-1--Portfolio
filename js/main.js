@@ -151,7 +151,7 @@ async function getWeather() {
                 break;
 
             default:
-                weatherDescription = "Okänt väderkod";
+                weatherDescription = "Okänd väderkod";
                 weatherIcon = "cloudy.svg";
                 break;
 
