@@ -15,24 +15,12 @@
     <link rel="Stylesheet" href="css/contact-details.css" />
     <link rel="Stylesheet" href="css/footer.css" />
     <script src="js/main.js" defer></script>
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css?family=Audiowide"
-    />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
-      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Space+Grotesk:wght@300..700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
     <title>Gabriela Moras Portfolio</title>
@@ -75,16 +63,19 @@
       </nav>
     </header>
     <main>
+      <!-- HERO -->
+
       <section class="hero">
         <header class="hero-content">
           <p class="section-label">● PORTFOLIO · NÄSTA STEG: LIA</p>
           <h1>
-            <bold>Nyfiken i grunden. <span>Utvecklare på väg.</span></bold>
+            <bold>Från människor och ledarskap till kod.</bold>
           </h1>
           <p class="hero-description">
-            Jag studerar till .NET-utvecklare på Nackademin. Med erfarenhet av
-            människor, ledarskap och problemlösning tar jag mig an nya
-            utmaningar inom teknik och utveckling.
+            Jag har gått från att lösa problem i verksamheter till att bygga
+            lösningar med teknik. Nu studerar jag till .NET-utvecklare på
+            Nackademin och tar med mig erfarenheten av samarbete, ansvar och att
+            se helheten.
           </p>
           <a href="#projects" class="hero-button">
             Utforska mina projekt
@@ -124,7 +115,11 @@
           class="self-portrait"
           alt="Self-portrait"
         />
+        <a href="#about-me" class="hero-about-link"> Lär känna mig ↓ </a>
       </section>
+
+      <!-- ABOUT ME -->
+
       <section id="about-me" class="about section-container">
         <header class="about-header">
           <p class="section-label">● 01 / Om mig</p>
@@ -177,12 +172,23 @@
         </figure>
       </section>
 
+      <!-- SKILLS -->
+
       <section id="skills" class="skills section-container">
         <header class="skills-header">
-          <p class="section-label">● 02 / Tekniker</p>
-          <h2 class="section-title">Min verktygslåda</h2>
+          <!-- Grupperar sektionsetikett och rubrik för layouten -->
+          <div class="skills-heading">
+            <p class="section-label">● 02 / Tekniker</p>
+            <h2 class="section-title">Min verktygslåda</h2>
+          </div>
+          <p class="skills-intro">
+            <span class="skills-intro-heading"
+              >En grund att bygga vidare på.</span
+            >
+            Här är ett urval av de tekniker och verktyg jag hittills har arbetat
+            med under min utbildning till .NET-utvecklare.
+          </p>
         </header>
-
         <article class="skills-card">
           <h3>Backend & .NET</h3>
           <ul>
@@ -200,14 +206,17 @@
         <article class="skills-card">
           <h3>Frontend & gränssnitt</h3>
           <ul>
-            <li>HTML</li>
-            <li>CSS</li>
+            <li>HTML5</li>
+            <li>CSS3</li>
             <li>JavaScript</li>
             <li>Bootstrap</li>
             <li>WPF</li>
             <li>WinUI</li>
             <li>XAML</li>
             <li>MVVM</li>
+            <li>Responsiv webbdesign</li>
+            <li>Semantisk HTML</li>
+            <li>API-integration</li>
           </ul>
         </article>
         <article class="skills-card">
@@ -222,9 +231,13 @@
             <li>UML</li>
             <li>Agilt arbetssätt</li>
             <li>Enhetstestning</li>
+            <li>Projektledning</li>
           </ul>
         </article>
       </section>
+
+      <!-- PROJECTS -->
+
       <section id="projects" class="projects section-container">
         <header class="projects-header">
           <p class="section-label">● 03 /Projekt</p>
@@ -311,12 +324,17 @@
             ></a
           >
         </article>
+
+        <!-- WEATHER WIDGET -->
+
         <article class="weather-widget">
           <header class="weather-intro">
             <p>ETT LITET WEBBEXPERIMENT</p>
             <h3>Lite väder. Mycket kod.</h3>
             <p>Ett litet experiment med JavaScript och väder i realtid.</p>
           </header>
+
+          <!-- Grupperar plats och väderdata för widgetens layout -->
           <div class="weather-result">
             <p class="city">Stockholm, Sverige:</p>
             <div class="weather-data">
@@ -329,6 +347,9 @@
           </div>
         </article>
       </section>
+
+      <!-- CONTACT -->
+
       <section id="contact" class="contact section-container">
         <header class="contact-intro">
           <p class="section-label">● 04 /Kontakt</p>
@@ -418,6 +439,9 @@
         </aside>
       </section>
     </main>
+
+    <!-- FOOTER -->
+
     <footer class="site-footer">
       <p>
         <span>&copy; 2026 Gabriela Mora </span>
