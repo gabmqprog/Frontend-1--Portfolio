@@ -81,6 +81,10 @@ async function getWeather() {
 
     try {
         const response = await fetch(url);
+
+        if (!response.ok) {
+            throw new Error("Kunde inte hämta väderdata");
+        }
         const data = await response.json();
 
         const currentWeather = data.current;
@@ -151,7 +155,7 @@ async function getWeather() {
                 break;
 
             default:
-                weatherDescription = "Okänt väderkod";
+                weatherDescription = "Okänd väderkod";
                 weatherIcon = "cloudy.svg";
                 break;
 
