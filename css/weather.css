@@ -4,6 +4,7 @@
   font-family: var(--font-body);
   padding: 10px;
   border-radius: 3px;
+  margin-top: 20px;
 }
 
 .weather-intro h3 {
@@ -54,6 +55,7 @@
     justify-content: space-between;
     column-gap: 32px;
     padding: 10px 35px;
+    margin-top: 24px;
   }
 
   .weather-intro h3 {
