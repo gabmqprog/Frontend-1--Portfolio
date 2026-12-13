@@ -1,4 +1,4 @@
-//Navbar - hamburgare
+//Navbar - hamburger
 const menu = document.getElementById("hamburger-menu");
 const mobileMenu = document.getElementById("mobile-menu");
 const menuLinks = mobileMenu.querySelectorAll("a");
@@ -22,7 +22,7 @@ menuLinks.forEach((link) => {
 
 
 
-//Formuläret 
+//// Validates the contact form input
 
 function validateForm() {
     let isValid = true;
