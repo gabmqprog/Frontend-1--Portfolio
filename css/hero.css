@@ -1,13 +1,11 @@
 .hero {
   padding: 24px 20px;
+  position: relative;
 }
 
 .hero h1 {
   font-family: var(--font-heading);
   line-height: 1.15;
-}
-.hero h1 span {
-  display: block;
 }
 
 .hero-description {
@@ -60,24 +58,39 @@
   margin-top: 20px;
   font-size: 13px;
 }
-
+.hero-about-link {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  color: var(--color-primary);
+  margin-top: 20px;
+}
 @media (min-width: 768px) {
   .hero {
     padding: 60px 8%;
     display: flex;
     align-items: center;
     gap: 20px;
+    padding-bottom: 85px;
   }
   .self-portrait {
     width: 230px;
     margin: 0 0 0 30px;
     flex-shrink: 0;
   }
+
+  .hero-about-link {
+    position: absolute;
+    right: 8%;
+    bottom: 20px;
+    margin-top: 0;
+  }
 }
 
 @media (min-width: 900px) {
   .hero {
     gap: 40px;
+    position: relative;
   }
 
   .self-portrait {
